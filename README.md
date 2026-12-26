@@ -1,73 +1,73 @@
 # Özet Transfer
 
-Bilingual website for GO OZET GROUP, a VIP transfer company based in Ankara and Bodrum, Türkiye. Visitors browse the services and the fleet, fill in a short form and ask for a price on WhatsApp.
+Ankara ve Bodrum merkezli VIP transfer şirketi GO OZET GROUP için iki dilli web sitesi. Ziyaretçiler hizmetleri ve araç filosunu inceliyor, kısa bir form doldurup WhatsApp'tan fiyat istiyor.
 
-**Live site: [ozetgroup.com](https://www.ozetgroup.com)**
+**Canlı site: [ozetgroup.com](https://www.ozetgroup.com)**
 
-![Home page with the quick booking form](home.png)
+![Hızlı rezervasyon formunun olduğu ana sayfa](home.png)
 
-> This repository presents the project. The site belongs to a client, so the source code is private.
+> Bu repo projeyi tanıtır. Site bir müşteriye ait olduğu için kaynak kod gizlidir.
 
-## The goal
+## Amaç
 
-The company needed an online showcase and a fast way for customers to ask for a quote. Instead of a long contact form, the site turns the trip details into a ready WhatsApp message.
+Şirketin internette bir vitrine ve müşterilerin hızlıca teklif isteyebileceği bir yola ihtiyacı vardı. Site, uzun bir iletişim formu yerine yolculuk bilgilerini hazır bir WhatsApp mesajına çeviriyor.
 
-## What it includes
+## Neler içeriyor?
 
-- **Quick booking form:** pickup, destination, date, time and passenger count become a WhatsApp message
-- **Address suggestions:** locations are completed while typing, using the open source Photon service
-- **Two languages:** Turkish and English pages
-- **WhatsApp support window:** quick messages for prices, bookings and airport transfers
-- **Service and fleet pages:** airport, intercity, corporate and wedding transfers, with the vehicles available
-- **Responsive layout:** works on phones, tablets and desktops
+- **Hızlı rezervasyon formu:** nereden, nereye, tarih, saat ve yolcu sayısı bir WhatsApp mesajına dönüşüyor
+- **Adres önerileri:** açık kaynaklı Photon servisi, yazarken konumu tamamlıyor
+- **İki dil:** Türkçe ve İngilizce sayfalar
+- **WhatsApp destek penceresi:** fiyat, rezervasyon ve havalimanı transferi için hazır mesajlar
+- **Hizmet ve filo sayfaları:** havalimanı, şehirler arası, kurumsal ve düğün transferleri ile mevcut araçlar
+- **Uyumlu tasarım:** telefon, tablet ve bilgisayarda çalışıyor
 
-## Screenshots
+## Ekran görüntüleri
 
-| Services | Fleet |
+| Hizmetler | Araç filosu |
 |---|---|
-| ![Services page](services.png) | ![Fleet page](fleet.png) |
+| ![Hizmetler sayfası](services.png) | ![Araç filosu sayfası](fleet.png) |
 
-| About |
+| Hakkımızda |
 |---|
-| ![About page](about.png) |
+| ![Hakkımızda sayfası](about.png) |
 
-## Built with
+## Kullanılan teknolojiler
 
-| Area | Technology |
+| Alan | Teknoloji |
 |---|---|
 | Backend | ASP.NET Core MVC, C# |
-| Frontend | Razor, HTML, CSS, JavaScript, Bootstrap, jQuery |
-| Address search | Photon API |
-| Hosting | Windows hosting, Plesk, Let's Encrypt |
+| Ön yüz | Razor, HTML, CSS, JavaScript, Bootstrap, jQuery |
+| Adres arama | Photon API |
+| Barındırma | Windows hosting, Plesk, Let's Encrypt |
 
-## How it works
+## Nasıl çalışıyor?
 
 ```
-Booking form → address suggestions (Photon) → ready message → WhatsApp
+Rezervasyon formu → adres önerileri (Photon) → hazır mesaj → WhatsApp
 ```
 
-## Problems I solved
+## Çözdüğüm sorunlar
 
-- **Bootstrap loaded twice:** I removed the duplicate so pages download less code.
-- **Slow first image:** The main image is now WebP and loads first, while images further down wait until they are needed.
+- **Bootstrap iki kez yükleniyordu:** Fazla olanı kaldırdım, sayfalar daha az kod indiriyor.
+- **İlk görsel yavaş açılıyordu:** Ana görsel artık WebP ve önce yükleniyor. Aşağıdaki görseller gerekene kadar bekliyor.
 
-## Results
+## Sonuçlar
 
-Measured with Google PageSpeed Insights on 26 December 2026. Scores can change over time.
+26 Aralık 2026'da Google PageSpeed Insights ile ölçüldü. Puanlar zamanla değişebilir.
 
-| Category | Mobile | Desktop |
+| Kategori | Mobil | Masaüstü |
 |---|---|---|
-| Performance | 95 | 100 |
-| Accessibility | 95 | 95 |
-| Best practices | 100 | 100 |
+| Performans | 95 | 100 |
+| Erişilebilirlik | 95 | 95 |
+| En iyi uygulamalar | 100 | 100 |
 | SEO | 100 | 100 |
 
-## Author
+## Yazar
 
-Developed by **Şeyma Kelleci**. The design started from a free Bootstrap template that I customized for the company.
+**Şeyma Kelleci** tarafından geliştirildi. Tasarım, şirket için özelleştirdiğim ücretsiz bir Bootstrap temasıyla başladı.
 
-[Portfolio](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/%C5%9Feyma-k-411530249) · [GitHub](https://github.com/symkllci)
+[Portfolyo](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/seymakelleci) · [GitHub](https://github.com/symkllci)
 
-## License and notes
+## Lisans ve notlar
 
-This is a commercial project made for GO OZET GROUP. The source code, client information and server configuration are private and not shared here. The brand name, logo and images belong to the company.
+Bu, GO OZET GROUP için yapılmış ticari bir projedir. Kaynak kod, müşteri bilgileri ve sunucu ayarları gizlidir, burada paylaşılmaz. Marka adı, logo ve görseller şirkete aittir.
